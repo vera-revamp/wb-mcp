@@ -40,7 +40,7 @@ A comprehensive Model Context Protocol (MCP) server that provides access to all 
 
 ## ⚙️ Configuration
 
-### For Cursor
+### Fill .mcp.json
 
 1. **Update `.mcp.json` with your API token:**
    ```json
@@ -64,20 +64,6 @@ A comprehensive Model Context Protocol (MCP) server that provides access to all 
    - **Linux**: `~/.config/Cursor/User/globalStorage/`
 
 3. **Restart Cursor** to load the MCP server
-
-### For Other MCP Clients
-
-Add to your MCP client configuration:
-
-```yaml
-# Example for Claude Desktop
-mcpServers:
-  wildberries-api:
-    command: node
-    args: ["/path/to/wildberries-api-mcp-server/mcp-server.js"]
-    env:
-      WB_API_KEY: "your_token_here"
-```
 
 ## 🎯 Usage
 
